@@ -1,0 +1,8 @@
+# Imaging environment. Install a compatible PyRadiomics build separately (see README).
+SimpleITK==2.5.3
+numpy==2.3.5
+scipy==1.17.1
+scikit-learn==1.8.0
+joblib==1.5.3
+PyWavelets==1.9.0
+scikit-image==0.26.0

@@ -1,0 +1,7 @@
+# Keep all local inputs, fitted objects and generated results out of Git.
+*
+!/*.py
+!/README.md
+!/requirements.txt
+!/requirements-imaging.txt
+!/.gitignore

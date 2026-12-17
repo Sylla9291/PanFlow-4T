@@ -1,0 +1,107 @@
+"""Feature names in estimator input order. No feature values or fitted weights."""
+
+SCORE_FEATURES = {
+    1: (
+        "intra_h3_V_wavelet-LLL_glrlm_ShortRunEmphasis",
+        "intra_h3_V_log-sigma-5-mm-3D_glszm_ZoneEntropy",
+        "intra_h1_V_original_shape_Compactness2",
+        "intra_h1_V_log-sigma-3-mm-3D_glrlm_ShortRunEmphasis",
+        "peri_h4_V_log-sigma-3-mm-3D_glcm_Idn",
+        "intra_h3_A_wavelet-HLL_gldm_DependenceVariance",
+        "intra_h4_V_wavelet-HLL_glcm_SumAverage",
+        "intra_h1_V_square_ngtdm_Contrast",
+        "intra_h3_A_wavelet-HHL_glszm_SmallAreaEmphasis",
+        "intra_h3_A_square_glszm_SmallAreaEmphasis",
+        "peri_h4_V_wavelet-HLL_glcm_Imc2",
+        "peri_h3_A_wavelet-LLH_glcm_MaximumProbability",
+        "intra_h3_V_wavelet-LHL_ngtdm_Busyness",
+        "intra_h3_V_wavelet-HLH_glszm_SmallAreaLowGrayLevelEmphasis",
+        "peri_h4_A_log-sigma-3-mm-3D_firstorder_90Percentile",
+        "peri_h3_A_wavelet-HLL_firstorder_RootMeanSquared",
+        "intra_h4_A_wavelet-HLH_firstorder_Skewness",
+        "intra_h4_V_squareroot_firstorder_Skewness",
+        "peri_h4_V_gradient_glcm_Correlation",
+        "intra_h1_V_original_ngtdm_Strength",
+        "intra_h3_V_wavelet-HHL_firstorder_Median",
+        "intra_h2_A_wavelet-LHH_ngtdm_Complexity",
+        "peri_h1_A_lbp-2D_firstorder_RootMeanSquared",
+        "intra_h3_V_gradient_ngtdm_Strength",
+        "intra_h1_V_gradient_ngtdm_Strength",
+    ),
+    2: (
+        "intra_h1_A_original_shape_Compactness2",
+        "intra_h1_A_wavelet-HHL_glszm_SizeZoneNonUniformityNormalized",
+        "intra_h1_V_original_shape_Compactness2",
+        "intra_h1_V_square_glcm_MCC",
+        "intra_h1_V_wavelet-LHL_gldm_LargeDependenceLowGrayLevelEmphasis",
+        "intra_h1_V_wavelet-LLH_glszm_SizeZoneNonUniformityNormalized",
+        "intra_h3_V_lbp-2D_firstorder_Median",
+        "intra_h3_V_original_gldm_DependenceVariance",
+        "intra_h3_V_wavelet-LHL_glszm_GrayLevelNonUniformityNormalized",
+        "intra_h3_V_wavelet-LHL_glszm_SmallAreaHighGrayLevelEmphasis",
+        "intra_h4_A_wavelet-LLH_glrlm_ShortRunLowGrayLevelEmphasis",
+        "intra_h4_V_wavelet-LLL_glszm_SmallAreaLowGrayLevelEmphasis",
+        "peri_h1_A_wavelet-HLL_glszm_SmallAreaLowGrayLevelEmphasis",
+        "peri_h1_V_gradient_firstorder_10Percentile",
+        "peri_h1_V_wavelet-LLH_glcm_Correlation",
+        "peri_h1_V_wavelet-LLL_glrlm_RunEntropy",
+        "peri_h3_A_exponential_glszm_SmallAreaEmphasis",
+        "peri_h3_V_wavelet-HLH_ngtdm_Contrast",
+        "peri_h3_V_wavelet-LLL_gldm_LargeDependenceLowGrayLevelEmphasis",
+    ),
+    3: (
+        "peri_h2_A_squareroot_firstorder_RobustMeanAbsoluteDeviation",
+        "intra_h1_A_wavelet-HLH_glszm_SizeZoneNonUniformityNormalized",
+        "intra_h1_V_wavelet-HLL_gldm_LowGrayLevelEmphasis",
+        "intra_h1_V_wavelet-HLL_glszm_LowGrayLevelZoneEmphasis",
+        "peri_h1_V_wavelet-HHL_glszm_LargeAreaHighGrayLevelEmphasis",
+        "peri_h1_A_wavelet-HLH_firstorder_Kurtosis",
+        "intra_h4_V_wavelet-HLL_ngtdm_Contrast",
+        "intra_h4_V_exponential_glcm_Correlation",
+        "intra_h1_V_wavelet-HLL_ngtdm_Contrast",
+        "peri_h3_A_wavelet-LLL_glcm_Imc1",
+        "intra_h1_V_square_glrlm_LongRunEmphasis",
+        "intra_h1_A_wavelet-LHH_glszm_SizeZoneNonUniformityNormalized",
+        "peri_h1_A_original_glrlm_ShortRunLowGrayLevelEmphasis",
+        "intra_h1_A_original_shape_Flatness",
+        "peri_h4_V_wavelet-HHH_glcm_Correlation",
+        "intra_h1_V_original_shape_Flatness",
+        "intra_h1_V_squareroot_ngtdm_Coarseness",
+        "intra_h3_V_wavelet-LLL_gldm_SmallDependenceEmphasis",
+        "peri_h4_V_lbp-2D_firstorder_RobustMeanAbsoluteDeviation",
+        "intra_h3_V_squareroot_firstorder_Skewness",
+    ),
+    4: (
+        "intra_h1_A_gradient_firstorder_Skewness",
+        "intra_h3_V_wavelet-LLL_gldm_DependenceVariance",
+        "intra_h4_V_lbp-2D_firstorder_RobustMeanAbsoluteDeviation",
+        "peri_h1_A_squareroot_gldm_GrayLevelNonUniformity",
+        "intra_h1_A_lbp-2D_glszm_ZoneEntropy",
+        "intra_h3_A_wavelet-LLH_glrlm_LongRunHighGrayLevelEmphasis",
+        "intra_h1_A_log-sigma-5-mm-3D_glcm_Imc1",
+        "intra_h1_V_lbp-2D_glszm_ZoneEntropy",
+        "intra_h4_A_wavelet-LLL_glrlm_RunLengthNonUniformityNormalized",
+        "intra_h4_A_wavelet-LLL_glrlm_RunPercentage",
+        "intra_h3_V_wavelet-LLL_glcm_Imc1",
+        "intra_h1_V_wavelet-LLH_glrlm_ShortRunLowGrayLevelEmphasis",
+        "intra_h3_V_exponential_gldm_LargeDependenceLowGrayLevelEmphasis",
+        "peri_h3_V_lbp-2D_firstorder_RootMeanSquared",
+        "peri_h3_V_lbp-2D_firstorder_Mean",
+        "intra_h1_V_wavelet-HHL_glszm_GrayLevelNonUniformityNormalized",
+    ),
+}
+
+# The paired CT phases share one mask. Retain the venous measurement
+# for the following equal-valued descriptors in the attribution fits.
+OMIT_FOR_ATTRIBUTION = {
+    2: "intra_h1_A_original_shape_Compactness2",
+    3: "intra_h1_A_original_shape_Flatness",
+    4: "intra_h1_A_lbp-2D_glszm_ZoneEntropy",
+}
+
+def panel(task, purpose):
+    """Choose the ordered columns for one fit."""
+    if purpose not in ("scoring", "attribution"):
+        raise ValueError("Unknown feature panel")
+    skip = OMIT_FOR_ATTRIBUTION.get(task) if purpose == "attribution" else None
+    return [name for name in SCORE_FEATURES[task] if name != skip]
